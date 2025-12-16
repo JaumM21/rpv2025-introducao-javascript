@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulário Cadastro</title>
+</head>
+
+<body>
+
+    <main>
+        <h1>Formulário HTML - Cadastro</h1>
+        <form action="#" method="POST" id="form-login">
+            <div class="input-wrapper">
+                <label for="name">Nome</label>
+                <input type="text" name="name" id="name" placeholder="Digite o seu nome">
+
+            </div>
+            <div class="input-wrapper">
+                <label for="email">E-mail</label>
+                <input type="text" name="email" id="email" placeholder="Digite seu e-mail">
+            </div>
+            <div>
+                <label for="sexo">Sexo: </label>
+                <select name="sexo" id="sexo">
+                    <option value="">--Selecione uma opção--</option>
+                    <option value="F">Feminino</option>
+                    <option value="M">Masculino</option>
+                </select>
+            </div>
+            <div class="input-wrapper">
+                <label for="data">Data de nascimento</label>
+                <input type="date" name="data" id="email" placeholder="Data de nascimento">
+            </div>
+            <div class="button-wrapper">
+                <button id="btn-submit">Enviar</button>
+                <button id="btn-reset" type="reset">Limpar</button>
+            </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
